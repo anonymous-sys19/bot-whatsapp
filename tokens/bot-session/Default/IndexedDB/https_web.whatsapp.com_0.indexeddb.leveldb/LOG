@@ -1,0 +1,14 @@
+2025/06/17-20:48:05.198 c436d Reusing MANIFEST /home/ghostroot/Documentos/GIT/Bot-whatsapp/tokens/bot-session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/06/17-20:48:05.200 c436d Recovering log #2435
+2025/06/17-20:48:05.240 c436d Reusing old log /home/ghostroot/Documentos/GIT/Bot-whatsapp/tokens/bot-session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/002435.log 
+2025/06/17-20:48:05.243 c436d Delete type=2 #2381
+2025/06/17-20:48:05.243 c436d Delete type=2 #2438
+2025/06/17-20:48:05.243 c436d Delete type=2 #2410
+2025/06/17-20:48:05.243 c436d Delete type=2 #2379
+2025/06/17-20:48:05.243 c436d Delete type=2 #2382
+2025/06/17-20:48:05.243 c436d Delete type=2 #2385
+2025/06/17-20:48:05.243 c436d Delete type=2 #2378
+2025/06/17-20:48:05.244 c436d Delete type=2 #2380
+2025/06/17-20:48:05.244 c436d Delete type=2 #2383
+2025/06/17-20:48:05.244 c436d Delete type=2 #2384
+2025/06/17-20:48:07.053 c436f Manual compaction at level-0 from '\x001\x00\x00\x00' @ 72057594037927935 : 1 .. '\x002\x00\x00\x00' @ 0 : 0; will stop at (end)

@@ -1,0 +1,59 @@
+2025/06/17-20:37:13.019 c2da4 Reusing MANIFEST /home/ghostroot/Documentos/GIT/Bot-whatsapp/tokens/bot-session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/06/17-20:37:13.022 c2da4 Recovering log #2421
+2025/06/17-20:37:13.022 c2da4 Reusing old log /home/ghostroot/Documentos/GIT/Bot-whatsapp/tokens/bot-session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/002421.log 
+2025/06/17-20:37:13.023 c2da4 Delete type=2 #2400
+2025/06/17-20:37:13.914 c2da4 Compacting 1@1 + 9@2 files
+2025/06/17-20:37:13.975 c2da4 Generated table #2426@1: 89230 keys, 2240037 bytes
+2025/06/17-20:37:14.019 c2da4 Generated table #2427@1: 62805 keys, 2246801 bytes
+2025/06/17-20:37:14.052 c2da4 Generated table #2428@1: 9478 keys, 2185033 bytes
+2025/06/17-20:37:14.094 c2da4 Generated table #2429@1: 9383 keys, 2194474 bytes
+2025/06/17-20:37:14.141 c2da4 Generated table #2430@1: 23983 keys, 2260863 bytes
+2025/06/17-20:37:14.186 c2da4 Generated table #2431@1: 17349 keys, 2279491 bytes
+2025/06/17-20:37:14.241 c2da4 Generated table #2432@1: 21441 keys, 2288652 bytes
+2025/06/17-20:37:14.294 c2da4 Generated table #2433@1: 39674 keys, 2241141 bytes
+2025/06/17-20:37:14.316 c2da4 Generated table #2434@1: 3152 keys, 2093428 bytes
+2025/06/17-20:37:14.316 c2da4 Compacted 1@1 + 9@2 files => 20029920 bytes
+2025/06/17-20:37:14.322 c2da4 compacted to: files[ 0 1 37 0 0 0 0 ]
+2025/06/17-20:37:14.323 c2da4 Delete type=2 #2417
+2025/06/17-20:37:14.323 c2da4 Delete type=2 #2412
+2025/06/17-20:37:14.323 c2da4 Delete type=2 #2416
+2025/06/17-20:37:14.323 c2da4 Delete type=2 #2414
+2025/06/17-20:37:14.323 c2da4 Delete type=2 #2413
+2025/06/17-20:37:14.323 c2da4 Delete type=2 #2411
+2025/06/17-20:37:14.323 c2da4 Delete type=2 #2419
+2025/06/17-20:37:14.323 c2da4 Delete type=2 #2415
+2025/06/17-20:37:14.324 c2da4 Delete type=2 #2418
+2025/06/17-20:37:14.324 c2da4 Delete type=2 #2423
+2025/06/17-20:37:14.528 c2da5 Level-0 table #2436: started
+2025/06/17-20:37:14.531 c2da5 Level-0 table #2436: 13825 bytes OK
+2025/06/17-20:37:14.534 c2da5 Delete type=0 #2421
+2025/06/17-20:37:14.535 c2da3 Manual compaction at level-0 from '\x000\x00\x00\x00' @ 72057594037927935 : 1 .. '\x001\x00\x00\x00' @ 0 : 0; will stop at '\x000\x00\x00\x05' @ 5657422 : 1
+2025/06/17-20:37:14.535 c2da3 Compacting 1@0 + 1@1 files
+2025/06/17-20:37:14.537 c2da3 Generated table #2437@0: 361 keys, 7538 bytes
+2025/06/17-20:37:14.540 c2da3 Generated table #2438@0: 84 keys, 4313 bytes
+2025/06/17-20:37:14.540 c2da3 Compacted 1@0 + 1@1 files => 11851 bytes
+2025/06/17-20:37:14.543 c2da3 compacted to: files[ 0 2 37 0 0 0 0 ]
+2025/06/17-20:37:14.544 c2da3 Delete type=2 #2436
+2025/06/17-20:37:14.544 c2da3 Manual compaction at level-0 from '\x000\x00\x00\x05' @ 5657422 : 1 .. '\x001\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/06/17-20:37:16.558 c2da4 Compacting 1@1 + 2@2 files
+2025/06/17-20:37:16.609 c2da4 Generated table #2439@1: 89187 keys, 2240841 bytes
+2025/06/17-20:37:16.651 c2da4 Generated table #2440@1: 62917 keys, 2246273 bytes
+2025/06/17-20:37:16.653 c2da4 Generated table #2441@1: 5 keys, 2561 bytes
+2025/06/17-20:37:16.653 c2da4 Compacted 1@1 + 2@2 files => 4489675 bytes
+2025/06/17-20:37:16.657 c2da4 compacted to: files[ 0 1 38 0 0 0 0 ]
+2025/06/17-20:37:16.658 c2da4 Delete type=2 #2427
+2025/06/17-20:37:16.659 c2da4 Delete type=2 #2437
+2025/06/17-20:37:16.659 c2da4 Delete type=2 #2424
+2025/06/17-20:37:16.659 c2da4 Delete type=2 #2426
+2025/06/17-20:37:18.569 c2da4 Compacting 1@1 + 9@2 files
+2025/06/17-20:37:18.599 c2da4 Generated table #2442@1: 7254 keys, 2139844 bytes
+2025/06/17-20:37:18.627 c2da4 Generated table #2443@1: 12923 keys, 2139208 bytes
+2025/06/17-20:37:18.655 c2da4 Generated table #2444@1: 13227 keys, 2138896 bytes
+2025/06/17-20:37:18.719 c2da4 Generated table #2445@1: 119200 keys, 2273416 bytes
+2025/06/17-20:37:18.779 c2da4 Generated table #2446@1: 103083 keys, 2252703 bytes
+2025/06/17-20:37:18.843 c2da4 Generated table #2447@1: 103474 keys, 2254129 bytes
+2025/06/17-20:37:18.906 c2da4 Generated table #2448@1: 102170 keys, 2250743 bytes
+2025/06/17-20:37:18.978 c2da4 Generated table #2449@1: 103481 keys, 2253759 bytes
+2025/06/17-20:37:19.008 c2da4 Generated table #2450@1: 41301 keys, 910246 bytes
+2025/06/17-20:37:19.008 c2da4 Compacted 1@1 + 9@2 files => 18612944 bytes
+2025/06/17-20:37:19.013 c2da4 compacted to: files[ 0 0 38 0 0 0 0 ]
